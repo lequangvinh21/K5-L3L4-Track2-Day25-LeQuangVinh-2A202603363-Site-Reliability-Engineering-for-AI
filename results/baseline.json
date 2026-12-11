@@ -8,8 +8,8 @@
     "p99": 297.0
   },
   "tpot_ms": {
-    "p50": 9.06,
-    "p95": 10.58
+    "p50": 8.58,
+    "p95": 9.1
   },
   "status_codes": {
     "200": 137
@@ -25,9 +25,9 @@
   "meta": {
     "scenario": "baseline",
     "seed": 25,
-    "policy_sha256": "1757254269a92043c5609aa8823e7aaf587b346d21094fdb56dce0026a4ff488",
+    "policy_sha256": "06b283c44fcc37c8b2eea82a995c60927c5621be69f7696cc439d68afd68f74d",
     "python": "3.12.10",
     "machine": "AMD64",
-    "finished_at": "2026-12-11T17:29:38+0700"
+    "finished_at": "2026-12-11T17:32:30+0700"
   }
 }
