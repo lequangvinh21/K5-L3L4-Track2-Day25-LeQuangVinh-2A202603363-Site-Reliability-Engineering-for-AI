@@ -22,7 +22,7 @@ CONFIG = {
 
 
 # --------------------------------------------------------------------------
-# B1 Â· Retry with backoff
+# B1 · Retry with backoff
 # --------------------------------------------------------------------------
 def backoff_delay(attempt: int, retry_after_s: float | None, rng: random.Random) -> float:
     """Full jitter above the provider's minimum wait, in seconds."""
@@ -35,7 +35,7 @@ def is_retryable(status: int) -> bool:
 
 
 # --------------------------------------------------------------------------
-# B2 Â· Circuit breaker (one instance per model)
+# B2 · Circuit breaker (one instance per model)
 # --------------------------------------------------------------------------
 class CircuitBreaker:
     """Serialize state transitions and admit a single recovery probe."""
@@ -80,7 +80,7 @@ class CircuitBreaker:
 
 
 # --------------------------------------------------------------------------
-# C1 Â· Per-tenant token bucket
+# C1 · Per-tenant token bucket
 # --------------------------------------------------------------------------
 class TokenBucket:
     """One burst-limited admission budget per tenant."""
@@ -104,7 +104,7 @@ class TokenBucket:
 
 
 # --------------------------------------------------------------------------
-# C2 Â· Admission control / load shedding
+# C2 · Admission control / load shedding
 # --------------------------------------------------------------------------
 def should_shed(inflight: int, recent_p95_ttft_ms: float | None) -> bool:
     """Bound queueing even before the gateway has enough latency samples."""
