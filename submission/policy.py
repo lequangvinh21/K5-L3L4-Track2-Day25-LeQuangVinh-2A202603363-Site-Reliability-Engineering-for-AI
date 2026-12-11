@@ -11,18 +11,18 @@ import time
 CONFIG = {
     "primary_model": "main-large",
     "fallback_model": "fallback-small",
-    "max_attempts": 2,               # total tries per model (1 = no retry)
+    "max_attempts": 2,               # total tries per model
     "request_timeout_s": 10.0,       # per provider call
-    "max_inflight": 11,            # gateway concurrency cap (C)
-    "tenant_rate_per_s": 8.0,     # token-bucket refill per tenant, requests/s (C)
-    "tenant_burst": 12,            # token-bucket capacity per tenant (C)
+    "max_inflight": 13,              # gateway concurrency cap (C)
+    "tenant_rate_per_s": 9.0,        # token-bucket refill per tenant, requests/s (C)
+    "tenant_burst": 16,              # token-bucket capacity per tenant (C)
     "breaker_failure_threshold": 5,  # consecutive failures that open the breaker (B)
     "breaker_reset_s": 2.0,          # how long the breaker stays open (B)
 }
 
 
 # --------------------------------------------------------------------------
-# B1 · Retry with backoff
+# B1 Â· Retry with backoff
 # --------------------------------------------------------------------------
 def backoff_delay(attempt: int, retry_after_s: float | None, rng: random.Random) -> float:
     """Full jitter above the provider's minimum wait, in seconds."""
@@ -35,7 +35,7 @@ def is_retryable(status: int) -> bool:
 
 
 # --------------------------------------------------------------------------
-# B2 · Circuit breaker (one instance per model)
+# B2 Â· Circuit breaker (one instance per model)
 # --------------------------------------------------------------------------
 class CircuitBreaker:
     """Serialize state transitions and admit a single recovery probe."""
@@ -80,7 +80,7 @@ class CircuitBreaker:
 
 
 # --------------------------------------------------------------------------
-# C1 · Per-tenant token bucket
+# C1 Â· Per-tenant token bucket
 # --------------------------------------------------------------------------
 class TokenBucket:
     """One burst-limited admission budget per tenant."""
@@ -104,7 +104,7 @@ class TokenBucket:
 
 
 # --------------------------------------------------------------------------
-# C2 · Admission control / load shedding
+# C2 Â· Admission control / load shedding
 # --------------------------------------------------------------------------
 def should_shed(inflight: int, recent_p95_ttft_ms: float | None) -> bool:
     """Bound queueing even before the gateway has enough latency samples."""

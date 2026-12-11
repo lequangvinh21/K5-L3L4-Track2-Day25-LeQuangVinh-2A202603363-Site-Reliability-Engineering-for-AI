@@ -80,10 +80,10 @@
   "meta": {
     "scenario": "burn",
     "seed": 25,
-    "policy_sha256": "7bcfc7d24faf65200add30d61c98964ab7bc580404509898784fe3db60c248bb",
+    "policy_sha256": "7bf8fe4ea0f8ab133000f23a9b920a21b3726df9b65efb601302964b01577cd5",
     "python": "3.12.10",
     "machine": "AMD64",
-    "finished_at": "2026-12-11T17:51:01+0700",
+    "finished_at": "2026-12-11T17:53:02+0700",
     "alerts_sha256": "329c162c82eca2a80db367d5170e3b9de798655cb9a41e2f2c865b9951885090"
   }
 }

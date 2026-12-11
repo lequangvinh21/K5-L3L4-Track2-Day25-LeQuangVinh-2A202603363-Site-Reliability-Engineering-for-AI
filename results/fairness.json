@@ -5,72 +5,72 @@
   },
   "shop": {
     "requests": 36,
-    "success_rate": 0.9722,
-    "good_rate": 0.9722,
+    "success_rate": 0.9444,
+    "good_rate": 0.9444,
     "ttft_ms": {
-      "p50": 140.0,
-      "p95": 282.0,
-      "p99": 343.0
+      "p50": 141.0,
+      "p95": 359.0,
+      "p99": 562.0
     },
     "tpot_ms": {
-      "p50": 8.58,
+      "p50": 9.06,
       "p95": 9.1
     },
     "status_codes": {
-      "200": 35,
-      "503": 1
+      "200": 34,
+      "503": 2
     },
     "fallback_share": 0.0,
-    "mean_attempts": 0.972
+    "mean_attempts": 0.944
   },
   "noisy": {
     "requests": 305,
-    "success_rate": 0.2787,
-    "good_rate": 0.2787,
+    "success_rate": 0.3213,
+    "good_rate": 0.3213,
     "ttft_ms": {
-      "p50": 140.0,
-      "p95": 375.0,
-      "p99": 469.0
+      "p50": 156.0,
+      "p95": 516.0,
+      "p99": 563.0
     },
     "tpot_ms": {
       "p50": 8.58,
       "p95": 9.1
     },
     "status_codes": {
-      "200": 85,
-      "503": 6,
-      "429": 214
+      "200": 98,
+      "503": 7,
+      "429": 200
     },
     "fallback_share": 0.0,
-    "mean_attempts": 0.279
+    "mean_attempts": 0.321
   },
   "all": {
     "requests": 341,
-    "success_rate": 0.3519,
-    "good_rate": 0.3519,
+    "success_rate": 0.3871,
+    "good_rate": 0.3871,
     "ttft_ms": {
-      "p50": 140.0,
-      "p95": 360.0,
-      "p99": 391.0
+      "p50": 141.0,
+      "p95": 500.0,
+      "p99": 562.0
     },
     "tpot_ms": {
       "p50": 8.58,
       "p95": 9.1
     },
     "status_codes": {
-      "200": 120,
-      "503": 7,
-      "429": 214
+      "200": 132,
+      "503": 9,
+      "429": 200
     },
     "fallback_share": 0.0,
-    "mean_attempts": 0.352
+    "mean_attempts": 0.387
   },
   "meta": {
     "scenario": "fairness",
     "seed": 25,
-    "policy_sha256": "7bcfc7d24faf65200add30d61c98964ab7bc580404509898784fe3db60c248bb",
+    "policy_sha256": "7bf8fe4ea0f8ab133000f23a9b920a21b3726df9b65efb601302964b01577cd5",
     "python": "3.12.10",
     "machine": "AMD64",
-    "finished_at": "2026-12-11T17:50:12+0700"
+    "finished_at": "2026-12-11T17:52:14+0700"
   }
 }

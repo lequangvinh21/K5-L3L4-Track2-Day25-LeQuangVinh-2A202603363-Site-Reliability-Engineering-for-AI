@@ -9,13 +9,13 @@
       "success_rate": 1.0,
       "good_rate": 1.0,
       "ttft_ms": {
-        "p50": 141.0,
+        "p50": 140.0,
         "p95": 172.0,
-        "p99": 250.0
+        "p99": 281.0
       },
       "tpot_ms": {
         "p50": 8.58,
-        "p95": 9.1
+        "p95": 9.06
       },
       "status_codes": {
         "200": 69
@@ -32,8 +32,8 @@
       "good_rate": 1.0,
       "ttft_ms": {
         "p50": 63.0,
-        "p95": 94.0,
-        "p99": 125.0
+        "p95": 125.0,
+        "p99": 172.0
       },
       "tpot_ms": {
         "p50": 4.55,
@@ -50,11 +50,11 @@
     },
     "ratelimit": {
       "requests": 81,
-      "success_rate": 0.8642,
-      "good_rate": 0.7901,
+      "success_rate": 0.9012,
+      "good_rate": 0.8148,
       "ttft_ms": {
         "p50": 140.0,
-        "p95": 1156.0,
+        "p95": 1157.0,
         "p99": 2125.0
       },
       "tpot_ms": {
@@ -62,23 +62,22 @@
         "p95": 9.1
       },
       "status_codes": {
-        "200": 70,
-        "429": 7,
-        "503": 4
+        "200": 73,
+        "429": 8
       },
-      "fallback_share": 0.0143,
-      "mean_attempts": 1.21,
-      "provider_calls": 98,
-      "amplification": 1.21,
+      "fallback_share": 0.0274,
+      "mean_attempts": 1.333,
+      "provider_calls": 108,
+      "amplification": 1.333,
       "description": "provider ITPM cut to 15k per key (429 + retry-after)"
     }
   },
   "meta": {
     "scenario": "chaos",
     "seed": 25,
-    "policy_sha256": "7bcfc7d24faf65200add30d61c98964ab7bc580404509898784fe3db60c248bb",
+    "policy_sha256": "7bf8fe4ea0f8ab133000f23a9b920a21b3726df9b65efb601302964b01577cd5",
     "python": "3.12.10",
     "machine": "AMD64",
-    "finished_at": "2026-12-11T17:50:01+0700"
+    "finished_at": "2026-12-11T17:52:03+0700"
   }
 }
