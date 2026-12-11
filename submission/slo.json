@@ -1,5 +1,5 @@
 {
-  "_doc": "SLO cho agent CSKH. Sửa giá trị và giải thích trong REPORT.md (Phần A).",
+  "_doc": "Mục tiêu 30 ngày cho gateway CSKH. Availability tính trên toàn bộ request. TTFT p95 tính trên request thành công.",
   "service": "cskh-agent-gateway",
   "ttft_p95_ms": 800,
   "availability": 0.99,

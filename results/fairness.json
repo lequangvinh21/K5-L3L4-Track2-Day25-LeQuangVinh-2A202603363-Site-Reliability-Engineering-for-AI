@@ -5,72 +5,72 @@
   },
   "shop": {
     "requests": 36,
-    "success_rate": 0.8611,
-    "good_rate": 0.1111,
+    "success_rate": 0.9722,
+    "good_rate": 0.9722,
     "ttft_ms": {
-      "p50": 7047.0,
-      "p95": 10000.0,
-      "p99": 10015.0
+      "p50": 140.0,
+      "p95": 282.0,
+      "p99": 343.0
     },
     "tpot_ms": {
-      "p50": 9.58,
-      "p95": 12.58
+      "p50": 8.58,
+      "p95": 9.1
     },
     "status_codes": {
-      "200": 31,
-      "504": 5
+      "200": 35,
+      "503": 1
     },
     "fallback_share": 0.0,
-    "mean_attempts": 1.0
+    "mean_attempts": 0.972
   },
   "noisy": {
     "requests": 305,
-    "success_rate": 0.7541,
-    "good_rate": 0.0492,
+    "success_rate": 0.2787,
+    "good_rate": 0.2787,
     "ttft_ms": {
-      "p50": 6031.0,
-      "p95": 9954.0,
-      "p99": 10000.0
+      "p50": 140.0,
+      "p95": 375.0,
+      "p99": 469.0
     },
     "tpot_ms": {
-      "p50": 9.58,
-      "p95": 11.1
+      "p50": 8.58,
+      "p95": 9.1
     },
     "status_codes": {
-      "200": 230,
-      "504": 47,
-      "429": 28
+      "200": 85,
+      "503": 6,
+      "429": 214
     },
     "fallback_share": 0.0,
-    "mean_attempts": 1.0
+    "mean_attempts": 0.279
   },
   "all": {
     "requests": 341,
-    "success_rate": 0.7654,
-    "good_rate": 0.0557,
+    "success_rate": 0.3519,
+    "good_rate": 0.3519,
     "ttft_ms": {
-      "p50": 6141.0,
-      "p95": 9954.0,
-      "p99": 10000.0
+      "p50": 140.0,
+      "p95": 360.0,
+      "p99": 391.0
     },
     "tpot_ms": {
-      "p50": 9.58,
-      "p95": 11.1
+      "p50": 8.58,
+      "p95": 9.1
     },
     "status_codes": {
-      "200": 261,
-      "504": 52,
-      "429": 28
+      "200": 120,
+      "503": 7,
+      "429": 214
     },
     "fallback_share": 0.0,
-    "mean_attempts": 1.0
+    "mean_attempts": 0.352
   },
   "meta": {
     "scenario": "fairness",
     "seed": 25,
-    "policy_sha256": "06b283c44fcc37c8b2eea82a995c60927c5621be69f7696cc439d68afd68f74d",
+    "policy_sha256": "7bcfc7d24faf65200add30d61c98964ab7bc580404509898784fe3db60c248bb",
     "python": "3.12.10",
     "machine": "AMD64",
-    "finished_at": "2026-12-11T17:33:23+0700"
+    "finished_at": "2026-12-11T17:50:12+0700"
   }
 }
